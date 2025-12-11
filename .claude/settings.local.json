@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test:*)",
+      "mcp__docs-langchain__SearchDocsByLangChain"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
