@@ -8,7 +8,7 @@
     "dialog:allow-save",
     "fs:allow-read-file",
     "fs:allow-write-file",
-    "fs:allow-create-dir",
+    "fs:allow-mkdir",
     "shell:allow-execute",
     "http:allow-fetch"
   ]

@@ -22,36 +22,6 @@
       "csp": null
     }
   },
-  "plugins": {
-    "shell": {
-      "open": true,
-      "scope": [
-        { "name": "ffmpeg", "cmd": "ffmpeg", "args": true },
-        { "name": "ffprobe", "cmd": "ffprobe", "args": true }
-      ]
-    },
-    "dialog": {
-      "open": true,
-      "save": true
-    },
-    "fs": {
-      "scope": [
-        "$APPDATA/**",
-        "$DOCUMENT/**",
-        "$DOWNLOAD/**",
-        "$VIDEO/**",
-        "$TEMP/**"
-      ]
-    },
-    "http": {
-      "scope": [
-        "https://api.openai.com/**",
-        "https://api.anthropic.com/**",
-        "https://api.deepseek.com/**",
-        "https://dashscope.aliyuncs.com/**",
-        "https://api.minimaxi.com/**"
-      ]
-    }
-  }
+  "plugins": {}
 }
 

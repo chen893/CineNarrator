@@ -24,6 +24,7 @@ src-tauri/gen/
 
 # IDEs
 .idea/
+.claude/
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
@@ -34,4 +35,3 @@ src-tauri/gen/
 .DS_Store
 Thumbs.db
 Desktop.ini
-

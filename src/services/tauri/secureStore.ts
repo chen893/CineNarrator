@@ -1,10 +1,9 @@
-import { invoke } from '@tauri-apps/api/core';
+import { invokeTauri } from './invoke';
 
 export async function storeApiKey(provider: string, key: string): Promise<void> {
-  return invoke('store_api_key', { provider, key });
+  return invokeTauri('store_api_key', { provider, key });
 }
 
 export async function getApiKey(provider: string): Promise<string | null> {
-  return invoke('get_api_key', { provider });
+  return invokeTauri('get_api_key', { provider });
 }
-

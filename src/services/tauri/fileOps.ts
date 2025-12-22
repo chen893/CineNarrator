@@ -1,5 +1,5 @@
-import { invoke } from '@tauri-apps/api/core';
 import { open } from '@tauri-apps/plugin-dialog';
+import { invokeTauri } from './invoke';
 
 export async function selectVideoFile(): Promise<string | null> {
   const res = await open({
@@ -22,11 +22,11 @@ export async function selectSubtitleFile(): Promise<string | null> {
 }
 
 export async function readFile(path: string): Promise<Uint8Array> {
-  return invoke('read_file', { path });
+  return invokeTauri('read_file', { path });
 }
 
 export async function writeFile(path: string, data: Uint8Array): Promise<void> {
-  return invoke('write_file', { path, data });
+  return invokeTauri('write_file', { path, data });
 }
 
 export async function getFileInfo(path: string): Promise<{
@@ -34,9 +34,9 @@ export async function getFileInfo(path: string): Promise<{
   modified: string;
   created: string;
 }> {
-  return invoke('get_file_info', { path });
+  return invokeTauri('get_file_info', { path });
 }
 
 export async function ensureDir(path: string): Promise<void> {
-  return invoke('ensure_dir', { path });
+  return invokeTauri('ensure_dir', { path });
 }
